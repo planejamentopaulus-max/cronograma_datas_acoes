@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#00906D">
-<title>Cronograma Outubro e Novembro 2026 · Paulu's</title>
+<title>Cronograma Outubro a Dezembro 2026 · Paulu's</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;600;700&family=Outfit:wght@800&display=swap">
 <style>
@@ -182,6 +182,13 @@ footer{text-align:center;font-size:12px;color:var(--suave);margin-top:22px}
 #camada .filtros{display:flex;gap:8px;overflow-x:auto;margin:0 -16px 10px;padding:2px 16px 4px;scrollbar-width:none}
 #camada .linha{color:inherit;align-items:center;font-size:inherit}
 body.travado{overflow:hidden}
+#camada .aviso-eq{background:#FFF1CC;color:#6B4A00;border-radius:12px;padding:10px 12px;font-size:13px;line-height:1.45;margin-bottom:12px}
+#camada .dias-sw{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:12px}
+#camada .dia-sw{appearance:none;font:inherit;font-size:13px;font-weight:700;min-height:42px;border-radius:10px;border:1px solid var(--verde);background:#fff;color:var(--verde-esc);cursor:pointer}
+#camada .dia-sw[aria-pressed="true"]{background:var(--verde-esc);color:#fff;border-color:var(--verde-esc)}
+#camada .dia-sw:focus-visible{outline:2px solid var(--verde-esc);outline-offset:2px}
+#camada h4.mini{margin:12px 0 6px;font-size:12px;letter-spacing:1px;text-transform:uppercase;color:var(--verde-esc)}
+#camada ul.mlist{margin:0;padding:0 0 0 18px;font-size:14px;line-height:1.6}
 .ver-fer{appearance:none;border:0;align-self:flex-start;margin-top:6px;background:var(--verde);color:#fff;font:inherit;font-size:13px;font-weight:700;border-radius:999px;padding:9px 14px;min-height:40px;cursor:pointer}
 .ver-fer:focus-visible{outline:2px solid var(--verde-esc);outline-offset:2px}
 .disp{background:#fff;border:1px solid var(--cinza);border-radius:12px;padding:10px 12px;margin-bottom:10px}
@@ -292,6 +299,7 @@ body.travado{overflow:hidden}
         <div><h2 id="fTitulo"></h2><p id="fSub"></p></div>
         <button class="fechar" id="fechar" aria-label="Fechar">×</button>
       </div>
+      <div class="dias-sw" id="fDias" hidden></div>
       <div class="resumo" id="fResumo"></div>
       <div class="seg" role="tablist" aria-label="Seções do feriado">
         <button role="tab" aria-selected="true" data-sec="unidades">Unidades</button>
@@ -369,6 +377,37 @@ body.travado{overflow:hidden}
       {d:27,cat:'evento',tipo:'Data comemorativa',com:true,titulo:'Dia do Técnico de Segurança'},
       {d:27,cat:'evento',tipo:'Ação',titulo:'Aniversariantes do mês',hora:'15h30 às 16h15',equipe:'RH',local:'Sala de Treinamento (Democrata)'},
       {d:29,cat:'ferias',titulo:'Último dia de férias · Tais (Nutricionista)',desc:'Retorno em 30/11'}
+     ]},
+    {ano:2026, mes:11, nome:'Dezembro 2026', abrev:'12',
+     ferias:'Nenhum período de férias lançado na agenda para dezembro.<br><b>Mariana Malta</b>: folga na quarta 09/12 (troca do feriado)',
+     itens:[
+      {d:2,cat:'treino',tipo:'Reunião',titulo:'Apresentação Resultados · Captação de Carnes',hora:'9h às 11h',equipe:'Açougue, Qualidade, Rafael e Adriano',local:'Online (sem local na agenda)'},
+      {d:2,cat:'fixa',tipo:'Reuniões fixas',titulo:'Consultoria Elisa · Gisele e Logística/Açougue',hora:'8h30 às 12h30 (Elisa) · 14h às 16h (Gisele)',local:'Sala de Treinamento (Democrata)'},
+      {d:4,cat:'evento',tipo:'Data comemorativa',com:true,titulo:'Aniversário de parceria · Rochfer'},
+      {d:4,cat:'evento',tipo:'Cardápio Natalino',titulo:'Cardápio Natalino · Rochfer, Ferracini/Arizona e Anatomic'},
+      {d:7,cat:'evento',tipo:'Funcionamento especial',titulo:'Véspera do feriado · dia útil com trocas de folga',desc:'Anatomic, Atonal e Democrata folgam (troca) · marmitas saem da Couroquímica',feriado:'2026-12-07'},
+      {d:7,cat:'fixa',tipo:'Reunião fixa',titulo:'Consultoria Elisa',hora:'Dia todo (horário a confirmar)',local:'Sala de Treinamento'},
+      {d:8,cat:'feriado',tipo:'Feriado municipal · Franca',titulo:'Imaculada Conceição · Padroeira de Franca',feriado:'2026-12-08'},
+      {d:9,cat:'treino',tipo:'Integração',titulo:'Integração e Boas Práticas do Novo Colaborador',hora:'8h15 às 9h45',equipe:'DP, Compras, RH e Qualidade',local:'Sala de Treinamento'},
+      {d:9,cat:'fixa',tipo:'Reuniões fixas',titulo:'Consultoria Elisa · Gisele e Logística/Açougue',hora:'8h30 às 12h30 (Elisa) · 14h às 16h (Gisele)',local:'Sala de Treinamento (Democrata)'},
+      {d:12,cat:'evento',tipo:'Evento',titulo:'Churrasco J Arantes'},
+      {d:14,cat:'fixa',tipo:'Reunião fixa',titulo:'Consultoria Elisa',hora:'Dia todo (horário a confirmar)',local:'Sala de Treinamento'},
+      {d:15,cat:'evento',tipo:'Cardápio Natalino',titulo:'Cardápio Natalino · Cocapec'},
+      {d:16,cat:'evento',tipo:'Cardápio Natalino',titulo:'Cardápio Natalino · Difiorenna'},
+      {d:16,cat:'fixa',tipo:'Reuniões fixas',titulo:'Consultoria Elisa · Gisele e Logística/Açougue',hora:'8h30 às 12h30 (Elisa) · 14h às 16h (Gisele)',local:'Sala de Treinamento (Democrata)'},
+      {d:17,cat:'evento',tipo:'Evento',titulo:'Confraternização Difiorenna'},
+      {d:17,cat:'evento',tipo:'Cardápio Natalino',titulo:'Cardápio Natalino · Democrata, Couroquímica e J Arantes'},
+      {d:18,cat:'evento',tipo:'Cardápio Natalino',titulo:'Cardápio Natalino · Della Torre, Cevasa e Gelco'},
+      {d:18,cat:'evento',tipo:'Ação',titulo:'Aniversariantes do mês',hora:'15h30 às 16h15',equipe:'RH',local:'Sala de Treinamento (Democrata)'},
+      {d:19,cat:'evento',tipo:'Cardápio Natalino',titulo:'Cardápio Natalino · Gelco'},
+      {d:19,cat:'evento',tipo:'Evento',titulo:'Churrasco J Arantes'},
+      {d:21,cat:'fixa',tipo:'Reunião fixa',titulo:'Consultoria Elisa',hora:'Dia todo (horário a confirmar)',local:'Sala de Treinamento'},
+      {d:22,cat:'treino',tipo:'Integração',titulo:'Integração e Boas Práticas do Novo Colaborador',hora:'7h30 às 9h',equipe:'DP, Compras, RH e Qualidade',local:'Sala de Treinamento'},
+      {d:23,cat:'evento',tipo:'Cardápio Natalino',titulo:'Cardápio Natalino · Jussara'},
+      {d:23,cat:'fixa',tipo:'Reuniões fixas',titulo:'Consultoria Elisa · Gisele e Logística/Açougue',hora:'8h30 às 12h30 (Elisa) · 14h às 16h (Gisele)',local:'Sala de Treinamento (Democrata)'},
+      {d:25,cat:'feriado',tipo:'Feriado nacional',titulo:'Natal'},
+      {d:28,cat:'fixa',tipo:'Reunião fixa',titulo:'Consultoria Elisa',hora:'Dia todo (horário a confirmar)',local:'Sala de Treinamento'},
+      {d:30,cat:'fixa',tipo:'Reuniões fixas',titulo:'Consultoria Elisa · Gisele e Logística/Açougue',hora:'8h30 às 12h30 (Elisa) · 14h às 16h (Gisele)',local:'Sala de Treinamento (Democrata)'}
      ]}
   ];
   var cores = {evento:'#B07A52',fixa:'#00906D',treino:'#00614C',feriado:'#8C8C8C'};
@@ -546,7 +585,37 @@ body.travado{overflow:hidden}
       {data:[2026,11,26], ini:'14:00', fim:'16:00', titulo:'Treinamento Lideranças: Qualidade e Segurança Alimentar', obs:'Jogos e dinâmicas para a equipe', local:'Local a confirmar', setores:'Qualidade e líderes das unidades', formato:'Presencial', convidados:15, aviso:'Confirmar se usa a sala (agenda sem local)'},
       {data:[2026,11,27], ini:'15:30', fim:'16:15', titulo:'Aniversariantes do mês', local:'Sala de Treinamento (Democrata)', setores:'RH', formato:'Presencial'}
     ]},
-    {nome:'Semana 49', datas:'30/11/2026', dias:[[2026,11,30]], reunioes:[]}
+    {nome:'Semana 49', datas:'30/11 a 04/12/2026', dias:[[2026,11,30],[2026,12,1],[2026,12,2],[2026,12,3],[2026,12,4]], reunioes:[
+      {data:[2026,11,30], ini:'07:00', fim:'18:00', semHorario:true, titulo:'Reuniões fixas: Consultoria Elisa', local:'Sala de Treinamento', setores:'Gestão de Pessoas', formato:'Presencial', cafe:'Café simples', kit:'Kit geral', aviso:'Dia todo na agenda · horário a confirmar'},
+      {data:[2026,12,2], ini:'09:00', fim:'11:00', online:true, titulo:'Apresentação Resultados · Captação de Carnes', local:'Online (sem local na agenda)', setores:'Açougue, Qualidade, Rafael e Adriano', formato:'Online', convidados:4},
+      {data:[2026,12,2], ini:'08:30', fim:'12:30', titulo:'Reuniões fixas: Consultoria Elisa', local:'Sala de Treinamento (Democrata)', setores:'Gestão de Pessoas', formato:'Presencial', convidados:4, cafe:'Café simples', kit:'Kit geral'},
+      {data:[2026,12,2], ini:'14:00', fim:'16:00', titulo:'Reuniões fixas: Gisele e Logística/Açougue', local:'Sala de Treinamento (Democrata)', setores:'Logística, Compras e Açougue', formato:'Presencial', convidados:4, cafe:'Café simples', kit:'Kit geral'}
+    ]},
+    {nome:'Semana 50', datas:'07/12 a 11/12/2026', dias:[[2026,12,7],[2026,12,8],[2026,12,9],[2026,12,10],[2026,12,11]],
+     fechados:{'2026-12-08':'Feriado municipal · Imaculada Conceição, Padroeira de Franca'}, reunioes:[
+      {data:[2026,12,7], ini:'07:00', fim:'18:00', semHorario:true, titulo:'Reuniões fixas: Consultoria Elisa', local:'Sala de Treinamento', setores:'Gestão de Pessoas', formato:'Presencial', cafe:'Café simples', kit:'Kit geral', aviso:'Dia todo na agenda · horário a confirmar'},
+      {data:[2026,12,9], ini:'08:15', fim:'09:45', titulo:'Integração e Boas Práticas do Novo Colaborador', local:'Sala de Treinamento', setores:'DP, Compras, RH e Qualidade', formato:'Presencial', convidados:5},
+      {data:[2026,12,9], ini:'08:30', fim:'12:30', titulo:'Reuniões fixas: Consultoria Elisa', local:'Sala de Treinamento (Democrata)', setores:'Gestão de Pessoas', formato:'Presencial', convidados:4, cafe:'Café simples', kit:'Kit geral'},
+      {data:[2026,12,9], ini:'14:00', fim:'16:00', titulo:'Reuniões fixas: Gisele e Logística/Açougue', local:'Sala de Treinamento (Democrata)', setores:'Logística, Compras e Açougue', formato:'Presencial', convidados:4, cafe:'Café simples', kit:'Kit geral'}
+    ]},
+    {nome:'Semana 51', datas:'14/12 a 18/12/2026', dias:[[2026,12,14],[2026,12,15],[2026,12,16],[2026,12,17],[2026,12,18]], reunioes:[
+      {data:[2026,12,14], ini:'07:00', fim:'18:00', semHorario:true, titulo:'Reuniões fixas: Consultoria Elisa', local:'Sala de Treinamento', setores:'Gestão de Pessoas', formato:'Presencial', cafe:'Café simples', kit:'Kit geral', aviso:'Dia todo na agenda · horário a confirmar'},
+      {data:[2026,12,16], ini:'08:30', fim:'12:30', titulo:'Reuniões fixas: Consultoria Elisa', local:'Sala de Treinamento (Democrata)', setores:'Gestão de Pessoas', formato:'Presencial', convidados:4, cafe:'Café simples', kit:'Kit geral'},
+      {data:[2026,12,16], ini:'14:00', fim:'16:00', titulo:'Reuniões fixas: Gisele e Logística/Açougue', local:'Sala de Treinamento (Democrata)', setores:'Logística, Compras e Açougue', formato:'Presencial', convidados:4, cafe:'Café simples', kit:'Kit geral'},
+      {data:[2026,12,18], ini:'15:30', fim:'16:15', titulo:'Aniversariantes do mês', local:'Sala de Treinamento (Democrata)', setores:'RH', formato:'Presencial'}
+    ]},
+    {nome:'Semana 52', datas:'21/12 a 25/12/2026', dias:[[2026,12,21],[2026,12,22],[2026,12,23],[2026,12,24],[2026,12,25]],
+     fechados:{'2026-12-25':'Feriado nacional · Natal'}, reunioes:[
+      {data:[2026,12,21], ini:'07:00', fim:'18:00', semHorario:true, titulo:'Reuniões fixas: Consultoria Elisa', local:'Sala de Treinamento', setores:'Gestão de Pessoas', formato:'Presencial', cafe:'Café simples', kit:'Kit geral', aviso:'Dia todo na agenda · horário a confirmar'},
+      {data:[2026,12,22], ini:'07:30', fim:'09:00', titulo:'Integração e Boas Práticas do Novo Colaborador', local:'Sala de Treinamento', setores:'DP, Compras, RH e Qualidade', formato:'Presencial', convidados:5},
+      {data:[2026,12,23], ini:'08:30', fim:'12:30', titulo:'Reuniões fixas: Consultoria Elisa', local:'Sala de Treinamento (Democrata)', setores:'Gestão de Pessoas', formato:'Presencial', convidados:4, cafe:'Café simples', kit:'Kit geral'},
+      {data:[2026,12,23], ini:'14:00', fim:'16:00', titulo:'Reuniões fixas: Gisele e Logística/Açougue', local:'Sala de Treinamento (Democrata)', setores:'Logística, Compras e Açougue', formato:'Presencial', convidados:4, cafe:'Café simples', kit:'Kit geral'}
+    ]},
+    {nome:'Semana 53', datas:'28/12 a 31/12/2026', dias:[[2026,12,28],[2026,12,29],[2026,12,30],[2026,12,31]], reunioes:[
+      {data:[2026,12,28], ini:'07:00', fim:'18:00', semHorario:true, titulo:'Reuniões fixas: Consultoria Elisa', local:'Sala de Treinamento', setores:'Gestão de Pessoas', formato:'Presencial', cafe:'Café simples', kit:'Kit geral', aviso:'Dia todo na agenda · horário a confirmar'},
+      {data:[2026,12,30], ini:'08:30', fim:'12:30', titulo:'Reuniões fixas: Consultoria Elisa', local:'Sala de Treinamento (Democrata)', setores:'Gestão de Pessoas', formato:'Presencial', convidados:4, cafe:'Café simples', kit:'Kit geral'},
+      {data:[2026,12,30], ini:'14:00', fim:'16:00', titulo:'Reuniões fixas: Gisele e Logística/Açougue', local:'Sala de Treinamento (Democrata)', setores:'Logística, Compras e Açougue', formato:'Presencial', convidados:4, cafe:'Café simples', kit:'Kit geral'}
+    ]}
   ];
   var DIAS = ['Domingo','Segunda-feira','Terça-feira','Quarta-feira','Quinta-feira','Sexta-feira','Sábado'];
   var hojeZero = new Date(agora.getFullYear(), agora.getMonth(), agora.getDate()).getTime();
@@ -561,7 +630,7 @@ body.travado{overflow:hidden}
   }
 
   function dispHTML(lista){
-    var ocup = lista.filter(function(r){return !r.online}).map(function(r){return [min(r.ini),min(r.fim),r.titulo]})
+    var ocup = lista.filter(function(r){return !r.online && !r.semHorario}).map(function(r){return [min(r.ini),min(r.fim),r.titulo]})
       .sort(function(a,b){return a[0]-b[0]});
     var livres = [], cur = ABRE;
     ocup.forEach(function(o){ if (o[0]>cur) livres.push([cur,o[0]]); cur = Math.max(cur,o[1]); });
@@ -587,15 +656,15 @@ body.travado{overflow:hidden}
       out += '<section class="sem-dia'+estado+'"><h3>'+DIAS[dt.getDay()]+' <small>'+dd(dia[2])+'/'+dd(dia[1])+'</small>'+(t===hojeZero?'<span class="tag-hoje">Hoje</span>':'')+'</h3>';
       if (s.fechados && s.fechados[k]){
         out += '<div class="sala-fechada"><b>Sala fechada</b><span>'+esc(s.fechados[k])+'</span>'
-          + (k==='2026-10-12'?'<button class="ver-fer" data-feriado="'+k+'" aria-haspopup="dialog">Ver funcionamento no feriado</button>':'')+'</div></section>';
+          + (/^(2026-10-12|2026-12-08)$/.test(k)?'<button class="ver-fer" data-feriado="'+k+'" aria-haspopup="dialog">Ver funcionamento no feriado</button>':'')+'</div></section>';
         return;
       }
       out += dispHTML(lista);
       lista.forEach(function(r){
         var online = !!r.online;
-        var conflito = online ? [] : lista.filter(function(o){ return o!==r && !o.online && min(o.ini)<min(r.fim) && min(r.ini)<min(o.fim); });
+        var conflito = (online||r.semHorario) ? [] : lista.filter(function(o){ return o!==r && !o.online && !o.semHorario && min(o.ini)<min(r.fim) && min(r.ini)<min(o.fim); });
         out += '<article class="reuniao'+estado+(online?' online':'')+'">'
-          + '<div class="r-topo"><span class="r-hora">'+r.ini+' às '+r.fim+'</span><span class="r-form'+(online?' online':'')+'">'+esc(r.formato)+'</span></div>'
+          + '<div class="r-topo"><span class="r-hora">'+(r.semHorario?'Dia todo':r.ini+' às '+r.fim)+'</span><span class="r-form'+(online?' online':'')+'">'+esc(r.formato)+'</span></div>'
           + '<h4 class="titulo">'+esc(r.titulo)+'</h4>'
           + (r.obs?'<p class="desc" style="font-size:13px;color:var(--suave)">'+esc(r.obs)+'</p>':'')
           + '<div class="linha">'+IC.local+'<span>'+esc(r.local)+'</span></div>'
@@ -682,11 +751,64 @@ body.travado{overflow:hidden}
         {setor:'Planejamento e Suporte', pessoas:[['Adriano','f'],['Heitor','f'],['Rafael','f']]},
         {setor:'RH e DP', pessoas:[['Fatinha','f'],['Lauane','v'],['Isadora','f'],['Isabely','f']]}
       ]
+    },
+    '2026-12-07': {
+      nome:'Imaculada Conceição', titulo:'Véspera · dia útil com trocas', resumoN:'folgam (troca)',
+      grupo:[['2026-12-07','Seg 07/12 · dia útil'],['2026-12-08','Ter 08/12 · feriado']],
+      aviso:['Anatomic, Atonal e Democrata folgam na segunda (troca) e trabalham na terça.','Couroquímica folga: o CD trabalha com redução (transporte ou marmitas) e a cozinha produz as marmitas.'],
+      unidades:[
+        ['Anatomic','n','Folga por troca · trabalha na terça'],['Atonal','n','Folga por troca · trabalha na terça'],['Democrata','n','Folga por troca · trabalha na terça'],
+        ['Arizona','n','Não trabalha (nem segunda, nem terça)'],
+        ['Couroquímica','r','Unidade de folga · CD com redução · cozinha produz as marmitas'],
+        ['Della Torre','a','Talvez normal ou só caleiros · a confirmar'],['Difiorenna','a','Ainda não sabe'],
+        ['Cevasa','t'],['Cocapec','t'],['Dikka','t'],['Eva Sola','t'],['Ferracini','t'],['Flormel','t'],['Focal','t'],
+        ['Gelco','t'],['J Arantes','t'],['JBS','t'],['Jussara','t'],['Nino','t'],['Rochfer','t']
+      ],
+      marmitas:[
+        {titulo:'Marmitas · almoço e jantar', saida:'Couroquímica', linhas:['Avisar Dyuly e Maria Olivia'], itens:[],
+         listas:[
+          {titulo:'Cardápio', itens:['Carne moída (½ porção)','Linguiça toscana (½ porção)','Nhoque ao sugo','Chuchu refogado (marmitas dia e noite)','Salada: alface e cenoura palito','Sobremesa: moranguete']},
+          {titulo:'Equipe Couroquímica', itens:['Fabiana','Francisca','Rafaela','Rosângela (noite)','Rosana (vai para a Ferracini ajudar)']}
+         ]}
+      ],
+      avisoEquipe:'Demais setores: segunda é dia normal para todos, exceto Adriano (folga por troca).',
+      equipe:[
+        {setor:'Nutricionistas e Técnico de Nutrição', pessoas:[['Amanda Franco','t','Jussara · não é feriado'],['Amanda Clemente','t','Cevasa · não é feriado'],['Camila Castro','l','Licença maternidade'],['Carolina Utzig','f','Folga do Nino'],['Dylyiene Silveira','t'],['Elisiane Ferreira','t'],['Erica Alvim','f','Folga da escala'],['Flavia Moscardini','a','Depende da Difiorenna'],['Giovanna Mule','t'],['Igor','t','Cevasa · não é feriado'],['Jéssica Braguim','f','Troca com a terça 08/12'],['Jéssica Machado','t'],['Kamilly','t','Jussara · não é feriado'],['Mara Rezende','f','Folga da escala'],['Maria Olivia Ferraz','t'],['Mariana Malta','t','Folga quarta 09/12 (troca)'],['Tais Pereira','t']]},
+        {setor:'Logística e Motoristas', pessoas:[['Gregor','t'],['João','t'],['Bruno','t'],['Tiago','t'],['Gilmar','t'],['José','t']]},
+        {setor:'Açougue', pessoas:[['Fabrício','t'],['Victor','t'],['Ronaldo','t']]},
+        {setor:'Compras', pessoas:[['Murilo','t']]},
+        {setor:'Planejamento e Tecnologia', pessoas:[['Adriano','f','Folga por troca'],['Heitor','t'],['Rafael','t']]},
+        {setor:'RH, DP e Financeiro', pessoas:[['Fatinha','t'],['Lauane','t'],['Isadora','t'],['Isabely','t']]}
+      ]
+    },
+    '2026-12-08': {
+      nome:'Imaculada Conceição · Padroeira de Franca', titulo:'Feriado municipal · Padroeira de Franca',
+      grupo:[['2026-12-07','Seg 07/12 · dia útil'],['2026-12-08','Ter 08/12 · feriado']],
+      unidades:[
+        ['Anatomic','t','Troca com a segunda'],['Atonal','t','Troca com a segunda'],['Democrata','t','Troca com a segunda'],
+        ['Cevasa','t','Não é feriado'],['Jussara','t','Não é feriado'],['JBS','t','Marmita da Ferracini'],
+        ['Couroquímica','t'],['Dikka','t'],['Eva Sola','t','Almoço e jantar'],['Ferracini','t'],['Flormel','t'],['Focal','t'],
+        ['Gelco','t'],['J Arantes','t'],['Nino','t'],
+        ['Arizona','n'],['Cocapec','n'],['Della Torre','n'],['Rochfer','n'],
+        ['Difiorenna','a','Ainda não sabe']
+      ],
+      marmitas:[
+        {titulo:'Marmitas · almoço', saida:'Ferracini', linhas:['Marmita JBS','Avisar Elisiane'], itens:[]},
+        {titulo:'Transportes · Democrata', saida:'Dikka e Atonal saem do Democrata', linhas:['Além dos transportes normais.','Josana e Vivian (equipe Cocapec) vão ajudar no Democrata.'], itens:[]}
+      ],
+      equipe:[
+        {setor:'Nutricionistas e Técnico de Nutrição', pessoas:[['Amanda Franco','t','Jussara · não é feriado'],['Amanda Clemente','t','Cevasa · não é feriado'],['Camila Castro','l','Licença maternidade'],['Carolina Utzig','t','Troca com 26/12'],['Dylyiene Silveira','f'],['Elisiane Ferreira','t','Avisar sobre as marmitas de terça'],['Erica Alvim','t'],['Flavia Moscardini','a','Depende da Difiorenna'],['Giovanna Mule','f'],['Igor','t','Cevasa · não é feriado'],['Jéssica Braguim','t','Troca com a segunda 07/12'],['Jéssica Machado','f'],['Kamilly','t','Jussara · não é feriado'],['Mara Rezende','t'],['Maria Olivia Ferraz','t','Troca com sexta 04/12'],['Mariana Malta','t','Folga quarta 09/12 (troca)'],['Tais Pereira','t']]},
+        {setor:'Logística e Motoristas', pessoas:[['Gregor','t'],['João','t'],['Bruno','t'],['Tiago','t'],['Gilmar','t'],['José','t']]},
+        {setor:'Açougue', pessoas:[['Fabrício','a'],['Victor','a'],['Ronaldo','a']]},
+        {setor:'Compras', pessoas:[['Murilo','f']]},
+        {setor:'Planejamento e Tecnologia', pessoas:[['Adriano','t'],['Heitor','f'],['Rafael','f']]},
+        {setor:'RH, DP e Financeiro', pessoas:[['Fatinha','f'],['Lauane','f'],['Isadora','a','Confirmar · nome cortado no PDF'],['Isabely','a','Confirmar · nome cortado no PDF']]}
+      ]
     }
   };
   var ROT_U = {t:'Trabalha', r:'Com redução', n:'Não trabalha', a:'A definir'};
-  var ROT_E = {t:'Trabalha', f:'Folga', v:'Férias', l:'Licença', af:'Afastada'};
-  var CLS_E = {t:'t', f:'n', v:'f', l:'l', af:'l'};
+  var ROT_E = {t:'Trabalha', f:'Folga', v:'Férias', l:'Licença', af:'Afastada', a:'A definir'};
+  var CLS_E = {t:'t', f:'n', v:'f', l:'l', af:'l', a:'a'};
   var SEM = ['DOM','SEG','TER','QUA','QUI','SEX','SÁB'];
   var DIAS = ['Domingo','Segunda-feira','Terça-feira','Quarta-feira','Quinta-feira','Sexta-feira','Sábado'];
   function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
@@ -702,15 +824,18 @@ body.travado{overflow:hidden}
     var p = chave.split('-'), dt = new Date(+p[0], +p[1]-1, +p[2]);
     document.getElementById('fDia').textContent = p[2];
     document.getElementById('fSem').textContent = SEM[dt.getDay()];
-    document.getElementById('fTitulo').textContent = 'Feriado · '+F.nome;
+    document.getElementById('fTitulo').textContent = F.titulo || ('Feriado · '+F.nome);
     document.getElementById('fSub').textContent = DIAS[dt.getDay()]+', '+p[2]+'/'+p[1]+'/'+p[0];
     var c = {t:0,n:0,a:0};
     F.unidades.forEach(function(u){ if(u[1]==='t'||u[1]==='r') c.t++; else c[u[1]]++; });
     document.getElementById('fResumo').innerHTML =
       '<div class="res t"><b>'+c.t+'</b><span>trabalham</span></div>'+
-      '<div class="res n"><b>'+c.n+'</b><span>não trabalham</span></div>'+
+      '<div class="res n"><b>'+c.n+'</b><span>'+(F.resumoN||'não trabalham')+'</span></div>'+
       '<div class="res a"><b>'+c.a+'</b><span>a definir</span></div>';
-    filtroU = 'todas'; secao('unidades');
+    var gd = document.getElementById('fDias');
+    gd.innerHTML = F.grupo ? F.grupo.map(function(g){ return '<button class="dia-sw" data-trocar="'+g[0]+'" aria-pressed="'+(g[0]===chave)+'">'+esc(g[1])+'</button>'; }).join('') : '';
+    gd.hidden = !F.grupo;
+    filtroU = 'todas'; secao(secAtual && camada.hidden===false ? secAtual : 'unidades');
     camada.hidden = false; document.body.classList.add('travado');
     document.getElementById('pagina').setAttribute('aria-hidden','true');
     requestAnimationFrame(function(){ requestAnimationFrame(function(){ camada.classList.add('aberta'); }); });
@@ -741,7 +866,8 @@ body.travado{overflow:hidden}
   function renderUnidades(){
     var F = atual;
     var filtros = [['todas','Todas'],['t','Trabalham'],['n','Não trabalham'],['a','A definir']];
-    var out = '<div class="filtros" role="group" aria-label="Filtrar unidades">';
+    var out = F.aviso ? '<div class="aviso-eq"><b>Atenção:</b><br>'+F.aviso.map(esc).join('<br>')+'</div>' : '';
+    out += '<div class="filtros" role="group" aria-label="Filtrar unidades">';
     filtros.forEach(function(f){ out += '<button class="filtro" data-fu="'+f[0]+'" aria-pressed="'+(filtroU===f[0])+'">'+f[1]+'</button>'; });
     out += '</div>';
     var lista = F.unidades.filter(function(u){
@@ -750,7 +876,7 @@ body.travado{overflow:hidden}
       return u[1]===filtroU;
     });
     // quem trabalha primeiro quando "todas"
-    if (filtroU==='todas'){ var ord={t:0,r:0,a:1,n:2}; lista = lista.slice().sort(function(a,b){return ord[a[1]]-ord[b[1]]}); }
+    if (filtroU==='todas'){ var ord={r:0,t:1,a:2,n:3}; lista = lista.slice().sort(function(a,b){return ord[a[1]]-ord[b[1]]}); }
     out += '<div class="lista">';
     lista.forEach(function(u){
       out += '<div class="linha"><div><span class="nome">'+esc(u[0])+'</span>'+(u[2]?'<span class="obs">'+esc(u[2])+'</span>':'')+'</div><span class="st '+u[1]+'">'+ROT_U[u[1]]+'</span></div>';
@@ -764,8 +890,11 @@ body.travado{overflow:hidden}
     atual.marmitas.forEach(function(m){
       out += '<div class="bloco"><h3>'+esc(m.titulo)+'</h3>'
         + (m.condicional?'<p class="sub"><span class="condicional">'+esc(m.condicional)+'</span></p>':'')
-        + '<div class="saida">Saída: '+esc(m.saida)+'</div>';
-      if (m.itens.length){
+        + '<div class="saida">'+(m.titulo.indexOf('Transportes')===0?'':'Saem da ')+esc(m.saida)+'</div>'
+        + (m.linhas?m.linhas.map(function(l){return '<p class="sub" style="margin:0 0 4px">'+esc(l)+'</p>'}).join(''):'')
+        + (m.listas?m.listas.map(function(L){return '<h4 class="mini">'+esc(L.titulo)+'</h4><ul class="mlist">'+L.itens.map(function(i){return '<li>'+esc(i)+'</li>'}).join('')+'</ul>'}).join(''):'');
+      if (m.listas || m.linhas){}
+      else if (m.itens.length){
         var tot = 0;
         m.itens.forEach(function(i){ tot += i[1]; out += '<div class="qtd"><span>'+esc(i[0])+'</span><b>± '+i[1]+'</b></div>'; });
         out += '<div class="qtd total"><span>Total estimado</span><b>± '+tot+'</b></div>';
@@ -781,7 +910,7 @@ body.travado{overflow:hidden}
     var trab = [];
     atual.equipe.forEach(function(s){ s.pessoas.forEach(function(p){ if(p[1]==='t') trab.push([p[0], s.setor, p[2]]); }); });
     var out = atual.avisoEquipe ? '<div class="aviso-eq">'+esc(atual.avisoEquipe)+'</div>' : '';
-    out += '<div class="plantao"><h3>Trabalham no feriado ('+trab.length+')</h3><ul>';
+    out += '<div class="plantao"><h3>'+(atual.resumoN?'Trabalham na segunda':'Trabalham no feriado')+' ('+trab.length+')</h3><ul>';
     trab.forEach(function(t){ out += '<li><div><b>'+esc(t[0])+'</b><span class="eq">'+esc(t[1])+'</span></div>'+(t[2]?'<span>'+esc(t[2])+'</span>':'')+'</li>'; });
     out += '</ul></div>';
     atual.equipe.forEach(function(s){
@@ -799,6 +928,8 @@ body.travado{overflow:hidden}
   document.addEventListener('click', function(e){
     var b = e.target.closest('[data-feriado]');
     if (b && !camada.contains(b)) { abrir(b.getAttribute('data-feriado'), b); return; }
+    var sw = e.target.closest('[data-trocar]');
+    if (sw){ var o = origem; abrir(sw.getAttribute('data-trocar'), o); return; }
     var fu = e.target.closest('[data-fu]');
     if (fu){ filtroU = fu.getAttribute('data-fu'); renderUnidades(); return; }
     var sb = e.target.closest('.seg button');
